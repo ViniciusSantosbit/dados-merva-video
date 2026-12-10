@@ -21,10 +21,19 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#2f9b5a,#c4f55a);-webki
 .card:after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#a6ec4c,transparent);opacity:.7}
 .card h2{font-size:1.5vh;letter-spacing:.18em;text-transform:uppercase;color:#6a8676;font-weight:500;margin-bottom:1vh;display:flex;justify-content:space-between}
 .card h2 i{font-style:normal;color:#a6ec4c}
-.card svg{flex:1;width:100%;min-height:0}
+
 .foot{grid-column:1/-1;font-size:1.35vh;color:#4c6456;z-index:1;display:flex;justify-content:space-between}
 .grow{transform-origin:left;animation:grow 1.3s cubic-bezier(.2,.8,.2,1) both}
 @keyframes grow{from{transform:scaleX(0)}}
 .draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.8s .3s ease-out forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .fade{animation:fade .6s both}@keyframes fade{from{opacity:0}}
+.chart{flex:1;min-height:0;position:relative}
+.chart svg{position:absolute;inset:0;overflow:visible}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s 2s infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.5}100%{transform:scale(2);opacity:0}}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:4.2vh;mix-blend-mode:lighten;filter:drop-shadow(0 0 10px rgba(166,236,76,.35))}
+.brand strong{font-family:'Space Grotesk',sans-serif;font-size:2.4vh;letter-spacing:.32em;color:#e6edf6;font-weight:700}
+.brand small{color:#4c6456;letter-spacing:.2em}
+.foot img{height:2.2vh;mix-blend-mode:lighten;vertical-align:middle;margin-right:8px}

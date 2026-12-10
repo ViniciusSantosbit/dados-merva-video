@@ -1,10 +1,11 @@
 import { BarChart, LineChart } from './charts'
+import logo from './assets/merva-logo.jpg'
 
 export default function App() {
   return (
     <main className="page">
       <header className="top mono">
-        <span><span className="dot" />MERVA // ANALYTICS</span>
+        <span className="brand"><img src={logo} alt="Merva" /><strong>MERVA</strong><small><span className="dot" />ANALYTICS</small></span>
         <span>N = 393 profissionais · 2026</span>
       </header>
 
@@ -34,7 +35,7 @@ export default function App() {
 
       <footer className="foot mono">
         <span>Fonte: Pesquisa IOB · CFC · Fenacon (abr–mai/2026) — cfc.org.br</span>
-        <span>merva</span>
+        <span><img src={logo} alt="" />merva</span>
       </footer>
     </main>
   )
